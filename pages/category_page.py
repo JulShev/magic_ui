@@ -15,8 +15,10 @@ class CategoryPage(BasePage):
         By.CSS_SELECTOR,
         "a.a-submit[aria-label='Shopping cart']")
 
-    def get_title_text(self):
-        return self.find(self.title_loc).text
+
+    def check_category_title_is_displayed(self):
+        title = self.find(self.title_loc).text
+        assert "Desks" in title
 
     def check_search_icon_is_displayed(self):
         search_icon = self.find(self.search_icon_loc)

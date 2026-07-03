@@ -1,6 +1,5 @@
 from selenium import webdriver
 import pytest
-from time import sleep
 from pages.cart_page import CartPage
 from pages.category_page import CategoryPage
 from pages.product_page import ProductPage
@@ -9,7 +8,6 @@ from pages.product_page import ProductPage
 @pytest.fixture()
 def driver():
     chrome_driver = webdriver.Chrome()
-    sleep(3)
     return  chrome_driver
 
 @pytest.fixture
